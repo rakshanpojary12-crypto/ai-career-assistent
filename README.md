@@ -1,11 +1,29 @@
-# Full Stack AI Career Coach with Next JS, Neon DB, Tailwind, Prisma, Inngest, Shadcn UI Tutorial 🔥🔥
-## https://youtu.be/UbXpRv5ApKA
+# CareerAI Assistant
 
-![sensai](https://github.com/user-attachments/assets/eee79242-4056-4d19-b655-2873788979e1)
+CareerAI Assistant is an AI powered web application that helps users improve their career preparation.
 
-### Make sure to create a `.env` file with following variables -
+## Features
+- AI Cover Letter Generator
+- Career Quiz Generator
+- AI Career Guidance
+- User Authentication
+- Personalized Career Suggestions
 
-```
+## Tech Stack
+- Next.js
+- Prisma
+- PostgreSQL
+- Tailwind CSS
+- Gemini AI
+
+## Setup
+
+1. Install dependencies
+
+npm install
+
+2. Create a ".env" file
+
 DATABASE_URL=
 
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
@@ -17,4 +35,10 @@ NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/onboarding
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/onboarding
 
 GEMINI_API_KEY=
-```
+
+3. Run the project
+
+npm run dev
+
+## Author
+Rakshan

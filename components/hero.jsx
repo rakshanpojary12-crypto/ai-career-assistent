@@ -46,18 +46,18 @@ const HeroSection = () => {
               Get Started
             </Button>
           </Link>
-          <Link href="https://www.youtube.com/roadsidecoder">
+          <Link href="https://www.instagram.com/_itz__rakshan?igsh=bjU3MG9kZ3hzaXI4">
             <Button size="lg" variant="outline" className="px-8">
-              Watch Demo
+              Instagram
             </Button>
           </Link>
         </div>
         <div className="hero-image-wrapper mt-5 md:mt-0">
           <div ref={imageRef} className="hero-image">
             <Image
-              src="/banner.jpeg"
-              width={1280}
-              height={720}
+              src="/banner.jpg"
+              width={1180}
+              height={10}
               alt="Dashboard Preview"
               className="rounded-lg shadow-2xl border mx-auto"
               priority
